@@ -1,15 +1,36 @@
 ```bash
-📂 src
- └── 📂 main         
-      ├── 📂 java          			
-      |     └── 📂 com           		
-      |          └── 📂 instagram
-      |               ├── 📂 domain               #도메인 관리
-      |               |    ├── 📂 comment           #댓글 도메인
-      |               |    |    ├── 📂 controller     #컨트롤러 계층
-      |               |    |    |      └── 📄 
 
-
-
+📂 main (root)
+ ├── 📂 nav
+ |    ├── 📄 nav.html
+ |    |── 📄 nav.css
+ |    └── 📂 image
+ |         └── 📄 navIMage1.jpg
+ ├── 📂 footer
+ |    ├── 📄 footer.html
+ |    |── 📄 footer.css
+ |    └── 📂 image
+ |         └── 📄 footerIMage1.jpg
+ ├── 📂 home
+ |    ├── 📄 home.html
+ |    |── 📄 home.css
+ |    └── 📂 image
+ |         └── 📄 navIMage1.jpg
+ ├── 📂 event
+ |    ├── 📄 event.html
+ |    |── 📄 event.css
+ |    └── 📂 image
+ |         └── 📄 eventIMage1.jpg
+ └── 📂 category
+      ├── 📂 man
+           |── 📄 man.html
+           |── 📄 man.css
+           |── 📂 image
+           |    └── 📄 eventIMage1.jpg
+           |── 📂 mandetail
+                |── mandetail.html  
+                |── manDetail.css
+                └── 📂 image
+                     └── 📄 eventIMage1.jpg
 
 ``` 
