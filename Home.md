@@ -2,6 +2,7 @@
 
 📂 main (root)
  ├── 📂 common
+ |    |    └── 📄 common.css
  |    ├── 📂 nav
  |    |    ├── 📄 nav.html
  |    |    ├── 📄 nav.css
