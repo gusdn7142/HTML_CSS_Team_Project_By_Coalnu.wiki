@@ -23,7 +23,7 @@
  |    └── 📂 image
  |         └── 📄 eventIMage1.jpg
  └── 📂 category
-      ├── 📂 man
+      └── 📂 man
            |── 📄 man.html
            |── 📄 man.css
            |── 📂 image
