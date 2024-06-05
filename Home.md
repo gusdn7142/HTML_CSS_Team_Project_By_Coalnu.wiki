@@ -27,7 +27,7 @@
            |── 📄 man.css
            |── 📂 image
            |    └── 📄 eventIMage1.jpg
-           |── 📂 mandetail
+           └── 📂 mandetail
                 |── mandetail.html  
                 |── manDetail.css
                 └── 📂 image
