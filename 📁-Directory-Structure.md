@@ -28,11 +28,11 @@
            |── 📄 man.html
            |── 📄 man.css
            |── 📂 image
-           |    └── 📄 eventIMage1.jpg
+           |    └── 📄 manIMage1.jpg
            └── 📂 mandetail
                 |── mandetail.html  
                 |── manDetail.css
                 └── 📂 image
-                     └── 📄 eventIMage1.jpg
+                     └── 📄 manDetailIMage1.jpg
 
 ``` 
